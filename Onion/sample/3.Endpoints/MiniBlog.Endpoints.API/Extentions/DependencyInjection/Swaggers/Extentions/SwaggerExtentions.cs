@@ -1,4 +1,4 @@
-﻿using Microsoft.OpenApi.Models;
+﻿using Microsoft.OpenApi;
 using MiniBlog.Endpoints.API.Extentions.DependencyInjection.Swaggers.Extentions;
 using MiniBlog.Endpoints.API.Extentions.DependencyInjection.Swaggers.Filters;
 using MiniBlog.Endpoints.API.Extentions.DependencyInjection.Swaggers.Options;
